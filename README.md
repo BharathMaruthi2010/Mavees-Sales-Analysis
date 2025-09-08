@@ -2,6 +2,11 @@
 
 **Mavees dashboard**: interactive Power BI report showing sales, customers, regional performance, returns, brand & store KPIs.
 
+#example
+
+<img width="1049" height="588" alt="Screenshot 2025-09-08 133831" src="https://github.com/user-attachments/assets/b355dfd6-055f-4946-b6ea-3fa227b8057a" />
+
+
 ![Preview screenshot](docs/screenshots/preview1.png)
 
 ## Table of contents
@@ -59,4 +64,5 @@ If you'd like to contribute, please:
 Choose a license and replace this section. Example: MIT — see `LICENSE` file.
 
 ## Contact
+
 Your name — email@example.com
